@@ -1,0 +1,26 @@
+.navbarContainer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbarBrand {
+    text-decoration: none;
+    color: #333;
+    margin-right: auto;
+}
+
+.navbarBrand h1 {
+    font-size: 24px;
+    font-weight: 600;
+    margin: 0;
+}
+
+@media (max-width: 991px) {
+    .navbarBrand {
+        width: 100%;
+        text-align: center;
+        margin: 10px 0 0 0;
+    }
+}
+
