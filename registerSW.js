@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/R.I.P.-Estimating-the-discharge-time-of-an-electric-bike-battery-frontend/sw.js', { scope: '/R.I.P.-Estimating-the-discharge-time-of-an-electric-bike-battery-frontend/' })})}
