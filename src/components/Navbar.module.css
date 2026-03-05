@@ -1,0 +1,64 @@
+.navbarContainer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.navbarBrand {
+    text-decoration: none;
+    color: #333;
+    margin-right: auto;
+}
+
+.navbarBrand h1 {
+    font-size: 24px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.userLabel {
+    display: inline-flex;
+    align-items: center;
+    margin: 0 12px;
+    font-size: 0.9rem;
+    color: #2f2f2f;
+}
+
+.logoutButton {
+    margin-left: 6px;
+}
+
+/* Адаптивность для мобильных устройств (< 576px) */
+@media (max-width: 575.98px) {
+    .navbarContainer {
+        padding: 0 15px;
+    }
+
+    .navbarBrand h1 {
+        font-size: 20px;
+    }
+}
+
+/* Адаптивность для планшетов и десктопов (576px - 991.98px) */
+@media (min-width: 576px) and (max-width: 991.98px) {
+    .navbarBrand {
+        width: 100%;
+        text-align: center;
+        margin: 10px 0 0 0;
+    }
+
+    .navbarBrand h1 {
+        font-size: 22px;
+    }
+}
+
+/* Адаптивность для больших экранов (>= 992px) */
+@media (min-width: 992px) {
+    .navbarContainer {
+        padding: 0 40px;
+    }
+}
+

@@ -1,0 +1,288 @@
+.page {
+    padding-bottom: 60px;
+}
+
+.container {
+    max-width: 1200px;
+    padding: 0 20px;
+}
+
+.heroContainer {
+    margin-top: 40px;
+}
+
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    margin-bottom: 80px;
+}
+
+.heroTitle {
+    font-size: 48px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 24px;
+    line-height: 1.2;
+}
+
+.heroDescription {
+    font-size: 20px;
+    line-height: 1.6;
+    color: #666;
+    max-width: 700px;
+    margin: 0 auto 40px auto;
+}
+
+.heroButton {
+    display: inline-block;
+    padding: 16px 40px;
+    background-color: #00BCD4;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 188, 212, 0.3);
+}
+
+.heroButton:hover {
+    background-color: #00ACC1;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 188, 212, 0.4);
+    color: white;
+    text-decoration: none;
+}
+
+.heroButton:visited {
+    color: white;
+}
+
+.featuresTitle {
+    font-size: 36px;
+    font-weight: 700;
+    color: #333;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.featuresRow {
+    margin-bottom: 80px;
+}
+
+.featureCard {
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 32px 24px;
+    height: 100%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    border: 1px solid #f0f0f0;
+    display: flex;
+    flex-direction: column;
+}
+
+.featureCard:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.featureIcon {
+    font-size: 48px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.featureTitle {
+    font-size: 20px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+.featureDescription {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #666;
+    text-align: center;
+    margin: 0;
+}
+
+.ctaSection {
+    background: linear-gradient(135deg, #00BCD4 0%, #0097A7 100%);
+    border-radius: 24px;
+    padding: 60px 40px;
+    text-align: center;
+    box-shadow: 0 8px 32px rgba(0, 188, 212, 0.2);
+}
+
+.ctaTitle {
+    font-size: 32px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.ctaDescription {
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 32px;
+    max-width: 600px;
+    margin: 0 auto 32px auto;
+}
+
+.ctaButton {
+    display: inline-block;
+    padding: 16px 40px;
+    background-color: #fff;
+    color: #00BCD4;
+    text-decoration: none;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.ctaButton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+    color: #00BCD4;
+    text-decoration: none;
+}
+
+.ctaButton:visited {
+    color: #00BCD4;
+}
+
+/* Адаптивность для мобильных устройств (< 576px) */
+@media (max-width: 575.98px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    .hero {
+        padding: 40px 15px;
+        margin-bottom: 40px;
+    }
+
+    .heroTitle {
+        font-size: 28px;
+        margin-bottom: 16px;
+    }
+
+    .heroDescription {
+        font-size: 16px;
+        margin-bottom: 24px;
+    }
+
+    .heroButton {
+        padding: 12px 28px;
+        font-size: 16px;
+    }
+
+    .featuresTitle {
+        font-size: 24px;
+        margin-bottom: 30px;
+    }
+
+    .featuresRow {
+        margin-bottom: 40px;
+    }
+
+    .featureCard {
+        padding: 24px 16px;
+        margin-bottom: 20px;
+    }
+
+    .featureIcon {
+        font-size: 36px;
+        margin-bottom: 16px;
+    }
+
+    .featureTitle {
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    .featureDescription {
+        font-size: 14px;
+    }
+
+    .ctaSection {
+        padding: 40px 20px;
+        border-radius: 16px;
+    }
+
+    .ctaTitle {
+        font-size: 24px;
+        margin-bottom: 16px;
+    }
+
+    .ctaDescription {
+        font-size: 16px;
+        margin-bottom: 24px;
+    }
+
+    .ctaButton {
+        padding: 12px 28px;
+        font-size: 16px;
+    }
+}
+
+/* Адаптивность для планшетов (576px - 767.98px) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+    .hero {
+        padding: 50px 20px;
+        margin-bottom: 60px;
+    }
+
+    .heroTitle {
+        font-size: 36px;
+    }
+
+    .heroDescription {
+        font-size: 18px;
+    }
+
+    .featuresTitle {
+        font-size: 30px;
+        margin-bottom: 50px;
+    }
+
+    .featureCard {
+        padding: 28px 20px;
+    }
+
+    .ctaSection {
+        padding: 50px 30px;
+    }
+
+    .ctaTitle {
+        font-size: 28px;
+    }
+}
+
+/* Адаптивность для десктопов (768px - 991.98px) */
+@media (min-width: 768px) and (max-width: 991.98px) {
+    .hero {
+        padding: 60px 30px;
+    }
+
+    .heroTitle {
+        font-size: 42px;
+    }
+
+    .featuresTitle {
+        font-size: 32px;
+    }
+}
+
+/* Адаптивность для больших экранов (>= 992px) */
+@media (min-width: 992px) {
+    .container {
+        padding: 0 40px;
+    }
+}
+
